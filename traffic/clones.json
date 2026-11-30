@@ -1,8 +1,8 @@
 {
   "totals": {
-    "count": 162,
-    "uniques_last_seen": 45,
-    "count_last_window": 81
+    "count": 184,
+    "uniques_last_seen": 49,
+    "count_last_window": 66
   },
   "history": [
     {
@@ -119,6 +119,41 @@
       "timestamp": "2026-11-22T00:00:00Z",
       "count": 32,
       "uniques": 22
+    },
+    {
+      "timestamp": "2026-11-23T00:00:00Z",
+      "count": 9,
+      "uniques": 7
+    },
+    {
+      "timestamp": "2026-11-24T00:00:00Z",
+      "count": 7,
+      "uniques": 5
+    },
+    {
+      "timestamp": "2026-11-25T00:00:00Z",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "timestamp": "2026-11-26T00:00:00Z",
+      "count": 0,
+      "uniques": 0
+    },
+    {
+      "timestamp": "2026-11-27T00:00:00Z",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "timestamp": "2026-11-28T00:00:00Z",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "timestamp": "2026-11-29T00:00:00Z",
+      "count": 2,
+      "uniques": 2
     }
   ]
 }
